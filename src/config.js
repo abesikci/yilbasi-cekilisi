@@ -9,5 +9,5 @@ export const SECRET_SANTA_CONFIG = {
   exclusions: [['Aycan', 'Seçil'], ['Fatih', 'Sabiha']],
   title: 'Yılbaşı Hediye Çekilişi',
   subtitle: 'Kendi adını seç ve bu yıl kime hediye alacağını öğren.',
-  eventNote: 'Bütçemiz sonsuz (:',
+  eventNote: 'Bütçe çekiliş sonrasında belirlenecek...',
 };
